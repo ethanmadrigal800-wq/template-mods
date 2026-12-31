@@ -6,10 +6,10 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "myname.first_mod",
+	"id": "ethan.first_mod",
 	"name": "First Vibecode Mod",
 	"version": "v1.0.0",
-	"developer": "Me",
+	"developer": "Ethan",
 	"description": "My first Geode mod built on Android.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
